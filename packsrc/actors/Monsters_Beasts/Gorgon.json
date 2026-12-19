@@ -723,7 +723,7 @@
       "type": "weapon",
       "system": {
         "tags": [],
-        "description": "A cloud of vapor 60' long and 10' wide. Any creature within the area must save vs. breath or be petrified.",
+        "description": "A cloud of vapor 60' long and 10' wide. Any creature within the area must save vs. turn to stone/paralysis or be petrified.",
         "gm": {
           "notes": ""
         },
@@ -736,7 +736,7 @@
         "natural": true,
         "damageRoll": "0",
         "damageType": "breath",
-        "breath": "",
+        "breath": "Petrification",
         "canMelee": true,
         "canRanged": true,
         "savingThrow": "paralysis",

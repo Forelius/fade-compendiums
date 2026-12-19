@@ -630,7 +630,7 @@
       "type": "weapon",
       "system": {
         "tags": [],
-        "description": "A cloud of vapor with a 60' range that can petrify creatures not made of earth if they fail a breath saving throw.",
+        "description": "A cloud of vapor 60' long and 10' wide. Any creature within the area must save vs. turn to stone/paralysis or be petrified.",
         "gm": {
           "notes": ""
         },
@@ -643,10 +643,10 @@
         "natural": true,
         "damageRoll": "0",
         "damageType": "breath",
-        "breath": "",
+        "breath": "Petrification",
         "canMelee": true,
         "canRanged": true,
-        "savingThrow": "breath",
+        "savingThrow": "paralysis",
         "saveDmgFormula": "",
         "mastery": "",
         "weaponType": "monster",
